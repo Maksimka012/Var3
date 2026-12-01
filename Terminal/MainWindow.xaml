@@ -17,5 +17,6 @@
                 </GridView>
             </ListView.View>
         </ListView>
+        <Button Click="Get" Margin="10" HorizontalAlignment="Left" VerticalAlignment="Bottom" Content="Получить по ебалу"/>
     </Grid>
 </Window>
